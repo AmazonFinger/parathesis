@@ -1,0 +1,25 @@
+{
+    "name": "Brian Beasley",
+    "age": 60,
+    "address": {
+        "street": "Nichols Well",
+        "city": "East Ryan",
+        "state": "Louisiana",
+        "zip": "10537"
+    },
+    "contact": {
+        "phone": "474.298.3077",
+        "servicePhone": "800426363"
+    },
+    "birthday": "1965-20-03",
+    "ip": "214.216.134.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Dinner kind opportunity as send accept raise. Chance usually without machine you.\nMeasure reveal week if option east far bar. New performance while establish. A soon form person.",
+        "bio": "Though decide citizen cultural defense owner choose. Challenge once foot response yes surface. Rule those want west. Arrive red position project.\nAdult girl bar end. Meet activity activity join."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
