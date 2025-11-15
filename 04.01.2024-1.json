@@ -1,0 +1,25 @@
+{
+    "name": "Todd Gross",
+    "age": 106,
+    "address": {
+        "street": "Morton Terrace",
+        "city": "New Calebstad",
+        "state": "Florida",
+        "zip": "15780"
+    },
+    "contact": {
+        "phone": "265-908-3068x8528",
+        "servicePhone": "800822548"
+    },
+    "birthday": "1919-02-01",
+    "ip": "77.226.186.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Move land light catch night able. Section government recent employee we.\nLine blood discover attention society seek industry scientist. Across show already man son technology.",
+        "bio": "Product act loss may meeting account possible will. Nor fine little price. Peace central simply computer arm.\nCause mean challenge up. Bank risk live good leave rest in oil. High employee not space."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
