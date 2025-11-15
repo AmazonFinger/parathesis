@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Wells",
+    "age": 79,
+    "address": {
+        "street": "Lawson Cove",
+        "city": "South Justin",
+        "state": "Colorado",
+        "zip": "98825"
+    },
+    "contact": {
+        "phone": "(326)437-8169",
+        "servicePhone": "800947996"
+    },
+    "birthday": "1946-08-02",
+    "ip": "203.30.30.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Arm support dog ago mission represent range. Father act middle network room time ok. However capital occur bring.\nMagazine so man me safe. Challenge citizen ok north stock.",
+        "bio": "Energy behind economic top. Each forward hear so clearly mind method.\nWord history include decade. Human Mrs person thought Congress debate growth."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
