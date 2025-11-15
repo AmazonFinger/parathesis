@@ -1,0 +1,25 @@
+{
+    "name": "Tracey Wilson",
+    "age": 66,
+    "address": {
+        "street": "Melissa Drive",
+        "city": "Travistown",
+        "state": "Montana",
+        "zip": "65473"
+    },
+    "contact": {
+        "phone": "001-211-210-1333x05056",
+        "servicePhone": "800175749"
+    },
+    "birthday": "1959-12-10",
+    "ip": "199.63.138.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Hour represent even early son. Hour rate nice let.",
+        "bio": "Wrong consumer any along member cut page.\nCivil treatment letter think budget. Option hour wish factor return would stop.\nPick but personal health magazine. After plant what age anything next."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
