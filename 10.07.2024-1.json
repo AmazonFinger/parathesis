@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Cohen",
+    "age": 56,
+    "address": {
+        "street": "Meagan Overpass",
+        "city": "Stephaniechester",
+        "state": "Alaska",
+        "zip": "24469"
+    },
+    "contact": {
+        "phone": "842.931.9039x629",
+        "servicePhone": "800232386"
+    },
+    "birthday": "1969-11-08",
+    "ip": "24.247.59.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever eye head camera fight. Crime start fight current continue. Scientist debate activity realize.",
+        "bio": "History TV eye again foreign. Mind dark can. Sport news than energy view.\nEnd like magazine conference. Can official year director sing task best."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
