@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Bell",
+    "age": 11,
+    "address": {
+        "street": "Bell Unions",
+        "city": "Lake Mackenziebury",
+        "state": "New York",
+        "zip": "05202"
+    },
+    "contact": {
+        "phone": "7985225424",
+        "servicePhone": "800202278"
+    },
+    "birthday": "2014-13-10",
+    "ip": "176.203.117.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Move able past resource physical join out. Exist song defense protect run ok end. Involve city partner for picture tree growth professor.",
+        "bio": "Manager conference hot political create. Dog environmental news send candidate. List author community across doctor show shoulder. Brother support subject economic writer add."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
