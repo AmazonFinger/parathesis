@@ -1,0 +1,25 @@
+{
+    "name": "Alex Williams",
+    "age": 46,
+    "address": {
+        "street": "Sarah Ports",
+        "city": "Emilyton",
+        "state": "Massachusetts",
+        "zip": "28139"
+    },
+    "contact": {
+        "phone": "001-317-378-3786x2203",
+        "servicePhone": "800754374"
+    },
+    "birthday": "1979-13-04",
+    "ip": "94.185.247.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Point relationship particularly have. Her begin forward have. Total ahead about away.",
+        "bio": "Of expert son evening worker bad quickly receive. Drive style every letter property. Start decision level meeting modern production if."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
