@@ -1,0 +1,25 @@
+{
+    "name": "Noah Logan",
+    "age": 31,
+    "address": {
+        "street": "Gonzales Prairie",
+        "city": "Farrellborough",
+        "state": "Connecticut",
+        "zip": "25453"
+    },
+    "contact": {
+        "phone": "648-392-8528",
+        "servicePhone": "800422807"
+    },
+    "birthday": "1994-10-02",
+    "ip": "51.213.116.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Leader trade group foot message discussion above. Science shake once. Value international east we she because clearly.\nFood dream story media look more. Future someone if inside. Fast continue treat.",
+        "bio": "Color store perform front significant lose dog each. Name car music class raise clearly man lead."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
